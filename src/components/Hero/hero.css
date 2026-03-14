@@ -1,0 +1,143 @@
+.container{
+    height: 750px;
+    padding:40px 10px;
+    background:linear-gradient(to right,rgba(8, 22, 102, 0.6), rgba(0,0,0,0.6)),
+    url("../../assets/Images/banner.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.content{
+    height: 500px;
+    padding: 40px;
+    display: flex;
+    
+}
+.left{
+    width: 50%;
+}
+.left h1{
+    font-size: 60px;
+}
+.sm-left{
+    display: none;
+    /* overflow:hidden; */
+}
+.right{
+    width: 50%;
+
+}
+.text{
+    color: white;
+}
+.btn{
+    display: flex;
+    gap: 10px;
+    margin: 30px 0px 30px 0px;
+}
+#btn-one{
+    background: rgb(255, 174, 0);
+    color: black;
+     border: none;
+}
+#btn-two{
+    background: transparent;
+    border: 1px solid white;
+    color: white;
+}
+button{
+    padding: 10px 25px;
+    border-radius: 5px;
+    border:none;
+    background: rgb(255, 174, 0);
+
+}
+.info{
+    color: white;
+    /* overflow:hidden; */
+}
+.img{
+    display: flex;
+    gap: 13px;
+   flex-wrap:wrap;
+align-items:center;
+}
+.img-sm{
+    width: 70px;
+max-width:100%;
+height:auto;
+object-fit:contain;
+}
+.icons{
+    display: flex;
+    gap:20px;
+    padding: 0 60px 0 60px;
+    justify-content: center;
+    align-items: center;
+}
+.icons img{
+    width: 13%;
+}
+.left p{
+    line-height: 2rem;
+}
+@media(max-width:1200px) {
+    .left{
+        width: 60%;
+    }
+    .right{
+        width: 40%;
+    }
+}
+@media(max-width:992px){
+    .left h1{
+         font-size: 50px;
+    }
+}
+@media(max-width:768px){
+    .left h1{
+         font-size: 40px;
+    }
+       .left{
+        width: 70%;
+    }
+    .right{
+        width: 30%;
+    }
+    .container{
+        height: 600px;
+    }
+   
+}
+@media(max-width:660px){
+    .left{
+        width: 100%;
+    }
+    .right{
+    display: none;
+}
+}
+@media(max-width:487px){
+    .left{
+    display: none;
+}
+.icons{
+    display: none;
+
+}
+.sm-left{
+    display: block;
+}
+.sm-left h1{
+    font-size: 60px;
+}
+.sm-left p{
+    font-size: 20px;
+}
+.content{
+    padding: 0px;
+}
+.container{
+    /* height: 600px; */
+    padding: 10px;
+}
+}
